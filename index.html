@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Portafolio</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background-color: #0d1117; color: #c9d1d9; line-height: 1.6; padding: 20px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        header { text-align: center; padding: 40px 0; border-bottom: 1px solid #30363d; }
+        h1 { color: #58a6ff; font-size: 2.5rem; }
+        p.subtitle { color: #8b949e; font-size: 1.2rem; margin-top: 5px; }
+        section { margin: 30px 0; }
+        h2 { color: #58a6ff; margin-bottom: 15px; border-bottom: 1px solid #21262d; padding-bottom: 5px; }
+        .projects-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+        .project-card { background: #161b22; border: 1px solid #30363d; border-radius: 8px; padding: 20px; }
+        .project-card h3 { color: #f0f6fc; margin-bottom: 10px; }
+        a { color: #58a6ff; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        ul { list-style-type: none; }
+        li { margin-bottom: 8px; }
+        footer { text-align: center; margin-top: 50px; color: #8b949e; font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>[Tu Nombre]</h1>
+            <p class="subtitle">Desarrollador Web / Apasionado por la Tecnología</p>
+        </header>
+
+        <section id="sobre-mi">
+            <h2>Sobre Mí</h2>
+            <p>¡Hola! Soy un desarrollador enfocado en crear soluciones tecnológicas eficientes. Me apasiona aprender nuevas herramientas y construir proyectos web.</p>
+        </section>
+
+        <section id="habilidades">
+            <h2>Habilidades</h2>
+            <ul>
+                <li>⚡ **Lenguajes:** HTML5, CSS3, JavaScript</li>
+                <li>🛠️ **Herramientas:** Git, GitHub, VS Code</li>
+            </ul>
+        </section>
+
+        <section id="proyectos">
+            <h2>Proyectos</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>Proyecto 1</h3>
+                    <p>Descripción breve de lo que hace este proyecto.</p>
+                    <a href="#" target="_blank">Ver Proyecto en GitHub →</a>
+                </div>
+                <div class="project-card">
+                    <h3>Proyecto 2</h3>
+                    <p>Descripción breve del proyecto y las tecnologías usadas.</p>
+                    <a href="#" target="_blank">Ver Proyecto en GitHub →</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto">
+            <h2>Contacto</h2>
+            <p>Puedes encontrarme o escribirme en:</p>
+            <ul>
+                <li>📧 Email: <a href="mailto:tu-email@correo.com">tu-email@correo.com</a></li>
+                <li>💼 LinkedIn: <a href="https://linkedin.com/in/tu-usuario" target="_blank">tu-perfil</a></li>
+                <li>🐙 GitHub: <a href="https://github.com/tu-usuario" target="_blank">tu-usuario</a></li>
+            </ul>
+        </section>
+
+        <footer>
+            <p>&copy; 2026 [Tu Nombre]. Creado con HTML y CSS puro.</p>
+        </footer>
+    </div>
+</body>
+</html>
